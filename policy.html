@@ -1,57 +1,345 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jailson - Política de Privacidade</title> 
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b111b">
+  <meta name="description" content="Política de Privacidade do aplicativo Minhas Compras.">
+  <title>Política de Privacidade | Minhas Compras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b111b;
+      --surface: #111b29;
+      --line: #293949;
+      --text: #f3f6f5;
+      --muted: #aebdc4;
+      --accent: #b8ef78;
+      --width: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 85% 0%, rgba(184, 239, 120, 0.07), transparent 24rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.75 "DM Sans", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    ::selection { background: var(--accent); color: #0b111b; }
+
+    .wrap {
+      width: min(var(--width), calc(100% - 48px));
+      margin: 0 auto;
+    }
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      color: var(--text);
+      text-decoration: none;
+      font: 700 1.25rem "Space Grotesk", sans-serif;
+      letter-spacing: -0.04em;
+    }
+    .brand span { color: var(--accent); }
+    .contact-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .contact-link:hover { color: var(--accent); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 60px;
+      align-items: end;
+      padding: 74px 0 58px;
+    }
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--accent);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .kicker::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--accent);
+    }
+    h1, h2, h3 {
+      font-family: "Space Grotesk", sans-serif;
+      line-height: 1.14;
+    }
+    h1 {
+      margin: 18px 0 16px;
+      font-size: clamp(2.8rem, 7vw, 5.6rem);
+      letter-spacing: -0.065em;
+    }
+    .hero p {
+      max-width: 650px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .app-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      background: var(--surface);
+    }
+    .app-card img {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+    .app-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+    .app-card strong {
+      display: block;
+      margin-top: 3px;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .policy-layout {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 760px);
+      gap: clamp(35px, 7vw, 90px);
+      align-items: start;
+      padding-bottom: 100px;
+    }
+    .toc {
+      position: sticky;
+      top: 24px;
+      border-left: 1px solid var(--line);
+      padding: 4px 0 4px 18px;
+    }
+    .toc strong {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--accent);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .toc a {
+      display: block;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      padding: 7px 0;
+    }
+    .toc a:hover { color: var(--text); }
+
+    .policy-content { min-width: 0; }
+    .policy-section {
+      scroll-margin-top: 24px;
+      padding: 34px 0;
+      border-top: 1px solid var(--line);
+    }
+    .policy-section:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+    .policy-section h2 {
+      margin: 0 0 20px;
+      font-size: clamp(1.55rem, 3vw, 2.25rem);
+      letter-spacing: -0.045em;
+    }
+    .policy-section p {
+      margin: 0;
+      color: #c7d1d5;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      margin-right: 9px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--accent);
+      font: 700 0.76rem "Space Grotesk", sans-serif;
+      vertical-align: middle;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 100px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .footer a { color: var(--text); text-decoration: none; }
+    .footer a:hover { color: var(--accent); }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 58px 0 46px;
+      }
+      .app-card { max-width: 280px; }
+      .policy-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+      .toc {
+        position: static;
+        display: flex;
+        gap: 8px 18px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+        border: 0;
+        border-block: 1px solid var(--line);
+      }
+      .toc strong { width: 100%; margin: 0; }
+      .toc a { padding: 4px 0; }
+    }
+
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 36px, var(--width)); }
+      .nav { min-height: 68px; }
+      .hero { padding: 42px 0 36px; }
+      h1 { font-size: clamp(2.55rem, 14vw, 3.8rem); }
+      .policy-section { padding: 28px 0; }
+      .footer {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        padding: 24px 0;
+      }
+    }
+
+    @media print {
+      body { background: #fff; color: #111; }
+      .nav, .toc, .app-card { display: none; }
+      .wrap { width: 100%; }
+      .hero { padding: 20px 0; }
+      .policy-layout { display: block; padding: 0; }
+      .policy-section { break-inside: avoid; border-color: #ccc; }
+      .policy-section p { color: #222; }
+      .footer { border-color: #ccc; color: #444; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="profile">
-            <img src="app.png" alt="Minhas compras">
+  <div class="wrap">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="https://jailson.es" aria-label="Jailson, página inicial">jailson<span>.</span>es</a>
+      <a class="contact-link" href="mailto:contato@jailson.es">Contato ↗</a>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <div class="kicker">Juridico &amp; privacidade</div>
+        <h1>Política de Privacidade</h1>
+        <p>Informações sobre como o aplicativo Minhas Compras coleta, utiliza e protege seus dados.</p>
+      </div>
+      <div class="app-card">
+        <img src="app.png" alt="Ícone do aplicativo Minhas Compras">
+        <div>
+          <span>Aplicativo</span>
+          <strong>Minhas Compras</strong>
         </div>
+      </div>
+    </header>
 
-        <div class="privacy-policy">
-            <h2>Política de Privacidade do Aplicativo "Minhas Compras"</h2>
-            <p>Esta Política de Privacidade descreve como o aplicativo "Minhas Compras" ("o Aplicativo") coleta, usa e compartilha suas informações. Ao usar o Aplicativo, você concorda com os termos desta Política.</p>
+    <main class="policy-layout">
+      <aside class="toc" aria-label="Seções da política">
+        <strong>Nesta página</strong>
+        <a href="#coleta">Informações coletadas</a>
+        <a href="#uso">Como usamos</a>
+        <a href="#compartilhamento">Compartilhamento</a>
+        <a href="#direitos">Direitos e escolhas</a>
+        <a href="#seguranca">Segurança</a>
+        <a href="#alteracoes">Alterações</a>
+        <a href="#contato">Contato</a>
+      </aside>
 
-            <h3>1. Informações que Coletamos</h3>
-            <p>Coletamos informações como seu nome e endereço de e-mail quando você cria uma conta. Também coletamos informações sobre como você usa o Aplicativo, incluindo os recursos que você acessa e os produtos que você adiciona à sua lista de compras. Além disso, coletamos informações sobre seu dispositivo, como tipo de dispositivo, sistema operacional e identificadores exclusivos. Para utilizar o recurso de reconhecimento de produtos, o Aplicativo acessa a câmera do seu dispositivo e pode armazenar as fotos dos produtos e etiquetas de preço que você escanear. Com sua permissão, o Aplicativo pode coletar informações sobre sua localização para fornecer recursos como comparação de preços em lojas próximas. Usamos cookies e tecnologias semelhantes para coletar informações sobre como você usa o Aplicativo.</p>
+      <article class="policy-content">
+        <section class="policy-section" id="coleta">
+          <h2><span class="section-number">1</span>Informações que coletamos</h2>
+          <p>Coletamos informações como seu nome e endereço de e-mail quando você cria uma conta. Também coletamos informações sobre como você usa o Aplicativo, incluindo os recursos que você acessa e os produtos que você adiciona à sua lista de compras. Além disso, coletamos informações sobre seu dispositivo, como tipo de dispositivo, sistema operacional e identificadores exclusivos. Para utilizar o recurso de reconhecimento de produtos, o Aplicativo acessa a câmera do seu dispositivo e pode armazenar as fotos dos produtos e etiquetas de preço que você escanear. Com sua permissão, o Aplicativo pode coletar informações sobre sua localização para fornecer recursos como comparação de preços em lojas próximas. Usamos cookies e tecnologias semelhantes para coletar informações sobre como você usa o Aplicativo.</p>
+        </section>
 
-            <h3>2. Como Usamos Suas Informações</h3>
-            <p>Usamos suas informações para fornecer, manter e melhorar o Aplicativo, personalizar sua experiência, enviar comunicações de marketing relevantes (com sua permissão), realizar pesquisas e análises e cumprir obrigações legais.</p>
+        <section class="policy-section" id="uso">
+          <h2><span class="section-number">2</span>Como usamos suas informações</h2>
+          <p>Usamos suas informações para fornecer, manter e melhorar o Aplicativo, personalizar sua experiência, enviar comunicações de marketing relevantes (com sua permissão), realizar pesquisas e análises e cumprir obrigações legais.</p>
+        </section>
 
-            <h3>3. Como Compartilhamos Suas Informações</h3>
-            <p>Podemos compartilhar suas informações com provedores de serviços, outros usuários (se você optar por compartilhar suas listas ou informações de preços) e autoridades governamentais, se necessário para cumprir a lei.</p>
+        <section class="policy-section" id="compartilhamento">
+          <h2><span class="section-number">3</span>Como compartilhamos suas informações</h2>
+          <p>Podemos compartilhar suas informações com provedores de serviços, outros usuários (se você optar por compartilhar suas listas ou informações de preços) e autoridades governamentais, se necessário para cumprir a lei.</p>
+        </section>
 
-            <h3>4. Seus Direitos e Escolhas</h3>
-            <p>Você tem o direito de acessar e corrigir suas informações pessoais. Para excluir sua conta e todos os seus dados permanentemente, acesse o Aplicativo em seu dispositivo, faça login em sua conta, procure o menu "Gerenciar Conta" e siga as instruções para exclusão. A exclusão da conta é irreversível e resultará na remoção permanente de todos os seus dados do Aplicativo.</p>
+        <section class="policy-section" id="direitos">
+          <h2><span class="section-number">4</span>Seus direitos e escolhas</h2>
+          <p>Você tem o direito de acessar e corrigir suas informações pessoais. Para excluir sua conta e todos os seus dados permanentemente, acesse o Aplicativo em seu dispositivo, faça login em sua conta, procure o menu "Gerenciar Conta" e siga as instruções para exclusão. A exclusão da conta é irreversível e resultará na remoção permanente de todos os seus dados do Aplicativo.</p>
+        </section>
 
-            <h3>5. Segurança</h3>
-            <p>Tomamos medidas razoáveis para proteger suas informações contra acesso não autorizado. No entanto, nenhum método de transmissão pela Internet ou armazenamento eletrônico é 100% seguro.</p>
+        <section class="policy-section" id="seguranca">
+          <h2><span class="section-number">5</span>Segurança</h2>
+          <p>Tomamos medidas razoáveis para proteger suas informações contra acesso não autorizado. No entanto, nenhum método de transmissão pela Internet ou armazenamento eletrônico é 100% seguro.</p>
+        </section>
 
-            <h3>6. Alterações nesta Política</h3>
-            <p>Podemos atualizar esta Política de Privacidade periodicamente. Quaisquer alterações serão publicadas no Aplicativo.</p>
+        <section class="policy-section" id="alteracoes">
+          <h2><span class="section-number">6</span>Alterações nesta política</h2>
+          <p>Podemos atualizar esta Política de Privacidade periodicamente. Quaisquer alterações serão publicadas no Aplicativo.</p>
+        </section>
 
-            <h3>7. Contato</h3>
-            <p>Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através do e-mail contato@jailson.es.</p>
-        
-        </div>
+        <section class="policy-section" id="contato">
+          <h2><span class="section-number">7</span>Contato</h2>
+          <p>Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através do e-mail <a href="mailto:contato@jailson.es">contato@jailson.es</a>.</p>
+        </section>
+      </article>
+    </main>
 
-        <div class="footer">
-            <p>© 2024 - Jailson Bezerra</p>
-        </div>
-    </div>
+    <footer class="footer">
+      <span>© 2024–2026 Jailson Bezerra</span>
+      <a href="mailto:contato@jailson.es">contato@jailson.es</a>
+    </footer>
+  </div>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KYQDJ9ETSY"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-KYQDJ9ETSY');
-    </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KYQDJ9ETSY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-KYQDJ9ETSY");
+  </script>
 </body>
 </html>
