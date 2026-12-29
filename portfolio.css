@@ -24,6 +24,24 @@
   margin-bottom: 20px;
 }
 .hero h1 { margin-bottom: 12px; }
+.hero-stack {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+  margin: 0;
+  padding: 14px 0;
+  border-block: 1px solid var(--line);
+}
+.hero-stack dt { font-size: .78rem; color: var(--muted); }
+.hero-stack dd { margin: 2px 0 0; font-size: .94rem; font-weight: 700; }
+.hero-stack-more { border-top: 0; margin-bottom: 20px; }
+.hero-stack-more ul { margin: 0 0 12px; padding-left: 20px; font-size: .86rem; }
+.hero-stack-more li + li { margin-top: 8px; }
+.hero-stack-more a { color: var(--blue); text-decoration: underline; }
+@media (max-width: 380px) {
+  .hero-stack { gap: 10px; }
+  .hero-stack dd { font-size: .82rem; }
+}
 
 
 .case-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
