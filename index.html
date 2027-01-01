@@ -56,32 +56,43 @@
       </header>
       <section class="content" id="projetos" aria-labelledby="projects-title">
         <div class="section-heading"><div><h2 id="projects-title">Projetos na Claro Brasil</h2></div><p>IA para diagnóstico de redes, BI para gestão, engenharia de dados e software para operações.</p></div>
-        <article class="featured" id="agentinoc" aria-labelledby="agentinoc-title">
-          <div class="featured-copy"><span class="tag">Inteligência artificial · AIOps</span><h3 id="agentinoc-title">Agentinoc<span>NOC agêntico</span></h3><p>Para analisar uma ocorrência, o time precisava consultar de 10 a 15 sistemas. Construí individualmente o MVP e evoluí a arquitetura para reunir contexto e apoiar o diagnóstico com agentes de IA.</p><p>O fluxo conecta alarmes, enriquecimento de dados, topologia e diagnóstico. A solução combina RAG híbrido, grafos, mensageria e supervisão humana.</p><div class="tech"><span>FastAPI</span><span>RabbitMQ</span><span>LangGraph</span><span>Qdrant</span><span>Neo4j</span><span>React</span></div></div>
-          <div class="featured-results"><span class="result-label">RESULTADOS NA OPERAÇÃO</span><div><strong>40+</strong><p>usuários diários</p></div><div><strong>97–99%</strong><p>de aprovação</p></div><div><strong>~20%</strong><p>dos atendimentos sem intervenção humana</p></div><details><summary>Mais sobre a arquitetura <span aria-hidden="true">+</span></summary><div class="detail-body"><p>FastAPI, PostgreSQL/JSONB e Redis na integração de dados; RabbitMQ na mensageria; Qdrant e Neo4j para recuperação híbrida e relações de topologia; LangGraph, MCP e function calling na orquestração dos agentes, com guardrails e intervenção humana. Interface em React e infraestrutura com Docker, Kubernetes, Prometheus e Grafana.</p></div></details></div>
-        </article>
-        <article class="featured" id="dados" aria-labelledby="dados-title">
-          <div class="featured-copy">
-            <span class="tag">Análise de dados e BI</span>
-            <h3 id="dados-title">BI de produtividade</h3>
-            <p>A área de aprovisionamento de redes precisava de uma visão consolidada da produtividade e da qualidade dos cadastros.</p>
-            <p>Levantei requisitos com a área, automatizei extrações em Python, tratei e cruzei bases e desenvolvi painéis de produtividade e qualidade cadastral. Implantei a gestão à vista em oito monitores.</p>
-            <div class="tech"><span>Python</span><span>Power BI</span><span>Tableau</span><span>Qlik Sense</span></div>
-          </div>
-          <div class="featured-results">
-            <span class="result-label">RESULTADO NA OPERAÇÃO</span>
-            <div><strong>~30%</strong><p>de ganho de produtividade observado na área em 12 meses durante a implantação, segundo medição da gerência.</p></div>
-          </div>
-        </article>
         <div class="case-grid">
-          <article class="case activation-case" id="ativacoes" aria-labelledby="ativacoes-title">
+          <article class="case project-story" id="agentinoc" aria-labelledby="agentinoc-title">
+            <div class="case-top"><span>Inteligência artificial · AIOps</span><span class="case-origin">Claro Brasil</span></div>
+            <div class="story-copy">
+              <h3 id="agentinoc-title">Agentinoc reúne o diagnóstico de redes em um só lugar</h3>
+              <p>Para analisar uma ocorrência, o time precisava consultar de 10 a 15 sistemas. <strong>Construí individualmente o MVP e evoluí a arquitetura</strong> para reunir alarmes, topologia e dados de rede em um diagnóstico assistido por IA.</p>
+            </div>
+            <ul class="story-evidence story-metrics" aria-label="Resultados do Agentinoc">
+              <li><strong>40+</strong> usuários diários</li>
+              <li><strong>97–99%</strong> de aprovação</li>
+              <li><strong>~20%</strong> dos atendimentos sem intervenção humana</li>
+            </ul>
+            <details>
+              <summary>Como construí o Agentinoc <span aria-hidden="true">+</span></summary>
+              <div class="detail-body"><p>Usei FastAPI, PostgreSQL/JSONB e Redis na integração de dados, RabbitMQ na mensageria, Qdrant e Neo4j na recuperação híbrida e nas relações de topologia. A orquestração usa LangGraph, MCP e chamadas de funções, com guardrails e supervisão humana. A interface usa React e a infraestrutura inclui Docker, Kubernetes, Prometheus e Grafana.</p></div>
+            </details>
+          </article>
+          <article class="case project-story" id="dados" aria-labelledby="dados-title">
+            <div class="case-top"><span>Análise de dados e BI</span><span class="case-origin">Claro Brasil</span></div>
+            <div class="story-copy">
+              <h3 id="dados-title">Dei visibilidade à produtividade do cadastro de redes</h3>
+              <p><strong>Consolidei os dados, desenvolvi os painéis e implantei a gestão à vista em oito monitores.</strong> A área passou a acompanhar produtividade e qualidade cadastral em uma visão integrada.</p>
+            </div>
+            <p class="story-evidence story-highlight"><strong>~30% de ganho de produtividade</strong> observado em 12 meses durante a implantação, segundo medição da gerência.</p>
+            <details>
+              <summary>Como implantei a gestão à vista <span aria-hidden="true">+</span></summary>
+              <div class="detail-body"><p>Levantei requisitos com a área, automatizei extrações em Python, tratei e cruzei as bases e desenvolvi painéis em Power BI, Tableau e Qlik Sense.</p></div>
+            </details>
+          </article>
+          <article class="case project-story" id="ativacoes" aria-labelledby="ativacoes-title">
             <div class="case-top"><span>Inteligência operacional</span><span class="case-origin">Claro Brasil</span></div>
-            <div class="activation-copy">
+            <div class="story-copy">
               <h3 id="ativacoes-title">Redesenhei a fila de ativações para liberar o faturamento</h3>
               <p>Num projeto para um dos maiores bancos do Brasil, um único circuito pendente impedia a Claro de faturar o serviço naquela agência.</p>
               <p><strong>Criei a regra de priorização, desenvolvi o painel que orientava a fila e automatizei a sincronização de cadastros.</strong> Os operadores passaram a cadastrar cada ordem uma só vez.</p>
             </div>
-            <dl class="activation-flow" aria-label="Mudança no critério de prioridade">
+            <dl class="story-evidence story-comparison" aria-label="Mudança no critério de prioridade">
               <div>
                 <dt>Antes</dt>
                 <dd>Atender por ordem de chegada</dd>
@@ -92,7 +103,7 @@
                 <dd>A última ativação concluía a entrega da agência.</dd>
               </div>
             </dl>
-            <p class="activation-scale">Escala do projeto <span>Cerca de <strong>4 mil circuitos</strong> em <strong>130 agências</strong></span></p>
+            <p class="story-scale">Escala do projeto <span>Cerca de <strong>4 mil circuitos</strong> em <strong>130 agências</strong></span></p>
             <details>
               <summary>Como implementei a solução <span aria-hidden="true">+</span></summary>
               <div class="detail-body">
@@ -101,22 +112,49 @@
               </div>
             </details>
           </article>
-          <article class="case" id="pipelines">
-      <div class="case-top"><span>Engenharia de dados</span><span class="case-origin">Claro Brasil</span></div>
-      <h3>Scripts isolados viraram pipelines.</h3><p class="case-problem">Rotinas independentes e tarefas agendadas dificultavam a manutenção e o acompanhamento das automações.</p>
-      <div class="case-result"><strong>Rastreabilidade</strong><p>e padronização para manter e acompanhar os processos da área.</p></div>
-      <details><summary>Minha contribuição e tecnologias <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Reescrevi rotinas em Python, organizei DAGs no Apache Airflow, documentei os fluxos e consolidei os dados em uma base centralizada.</p><p>Uma base mais organizada para sustentar a evolução das automações.</p><div class="tech"><span>Python</span><span>Apache Airflow</span><span>DAGs</span><span>Pipelines</span></div></div></details>
-    </article><article class="case" id="monitoramento">
-      <div class="case-top"><span>Monitoramento e automação</span><span class="case-origin">Claro Brasil</span></div>
-      <h3>Atualização de cadastros de monitoramento</h3><p class="case-problem">Uma base de monitoramento desatualizada comprometia a identificação de alarmes de falta de energia, os Dying Gasp.</p>
-      <div class="case-result"><strong>~50 mil</strong><p>pontos atualizados ao final, com mais de 13 mil já na primeira execução.</p></div>
-      <details><summary>Minha contribuição e tecnologias <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Mapeei as interfaces HTTP/JSON da aplicação e desenvolvi uma automação em Python para atualizar os cadastros em lote, com detecção recorrente.</p><p>A atualização recuperou o registro dos alarmes Dying Gasp.</p><div class="tech"><span>Python</span><span>HTTP / JSON</span><span>Monitoramento</span></div></div></details>
-    </article><article class="case" id="portal">
-      <div class="case-top"><span>Software para operações</span><span class="case-origin">Claro Brasil</span></div>
-      <h3>Consulta, cadastro e triagem no mesmo lugar.</h3><p class="case-problem">Analistas alternavam entre ferramentas para consultar informações, verificar pendências e registrar redes.</p>
-      <div class="case-result"><strong>Menos telas</strong><p>e apoio direto à decisão de executar o cadastro ou devolver a ordem para correção.</p></div>
-      <details><summary>Minha contribuição e tecnologias <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Desenvolvi um portal em Python com consultas e seleções em lote, sincronização com legados e classificação automática da completude das ordens.</p><p>A solução também automatizou avisos operacionais para a triagem de tickets.</p><div class="tech"><span>Python</span><span>Regras de negócio</span><span>Sistemas legados</span></div></div></details>
-    </article></div>
+          <article class="case project-story" id="pipelines" aria-labelledby="pipelines-title">
+            <div class="case-top"><span>Engenharia de dados</span><span class="case-origin">Claro Brasil</span></div>
+            <div class="story-copy">
+              <h3 id="pipelines-title">Transformei scripts isolados em pipelines rastreáveis</h3>
+              <p><strong>Reescrevi as rotinas em Python, migrei a execução para o Apache Airflow e centralizei os dados.</strong></p>
+            </div>
+            <dl class="story-evidence story-comparison" aria-label="Mudança na execução das automações">
+              <div><dt>Antes</dt><dd>Scripts e tarefas agendadas no Windows</dd></div>
+              <div><dt>Depois</dt><dd>Execução padronizada e rastreável</dd><dd>A área passou a acompanhar os fluxos no Airflow.</dd></div>
+            </dl>
+            <details>
+              <summary>Como organizei os fluxos <span aria-hidden="true">+</span></summary>
+              <div class="detail-body"><p>Converti as rotinas em DAGs no Airflow, documentei os fluxos e consolidei os dados em uma base centralizada.</p></div>
+            </details>
+          </article>
+          <article class="case project-story" id="monitoramento" aria-labelledby="monitoramento-title">
+            <div class="case-top"><span>Monitoramento e automação</span><span class="case-origin">Claro Brasil</span></div>
+            <div class="story-copy">
+              <h3 id="monitoramento-title">Recuperei o registro dos alarmes de falta de energia</h3>
+              <p>Uma base desatualizada comprometia os registros de alarmes Dying Gasp. <strong>Desenvolvi uma automação para atualizar os pontos de monitoramento em lote.</strong></p>
+            </div>
+            <p class="story-evidence story-highlight"><strong>Cerca de 50 mil pontos atualizados</strong> ao final, com mais de 13 mil já na primeira execução.</p>
+            <details>
+              <summary>Como automatizei as atualizações <span aria-hidden="true">+</span></summary>
+              <div class="detail-body"><p>Mapeei as interfaces HTTP/JSON da aplicação e implementei a atualização em lote e a detecção recorrente em Python.</p></div>
+            </details>
+          </article>
+          <article class="case project-story" id="portal" aria-labelledby="portal-title">
+            <div class="case-top"><span>Software para operações</span><span class="case-origin">Claro Brasil</span></div>
+            <div class="story-copy">
+              <h3 id="portal-title">Reuni consulta, cadastro e triagem em um portal</h3>
+              <p><strong>Desenvolvi o portal em Python e implementei as regras que classificavam as ordens.</strong> A solução ajudava o analista a decidir se podia cadastrar a ordem ou se precisava devolvê-la para correção.</p>
+            </div>
+            <dl class="story-evidence story-comparison" aria-label="Mudança no fluxo dos analistas">
+              <div><dt>Antes</dt><dd>Alternar entre sistemas para verificar pendências</dd></div>
+              <div><dt>Depois</dt><dd>Ver na mesma tela quais ordens estavam prontas</dd><dd>As ordens com pendências eram sinalizadas para correção.</dd></div>
+            </dl>
+            <details>
+              <summary>Como construí o portal <span aria-hidden="true">+</span></summary>
+              <div class="detail-body"><p>Implementei consultas e seleções em lote, sincronização com sistemas legados e avisos automáticos para a triagem de tickets.</p></div>
+            </details>
+          </article>
+        </div>
       </section>
       <section class="content" id="produtos" aria-labelledby="other-title"><div class="section-heading"><div><h2 id="other-title">Produtos independentes</h2></div><p>Mobilidade, rádio, APIs e energia conectada. Projetos próprios que você pode conhecer.</p></div><div class="project-grid">
           <a class="project project-link" id="df-bus" href="https://app.dfbus.com.br" target="_blank" rel="noopener noreferrer"><div class="project-top"><span>Mobilidade urbana</span><span class="external">↗</span></div><h3>DF Bus</h3><p>Informação de transporte público do DF em tempo real, busca de linhas, mapas e recursos de IA para apoiar passageiros.</p><div class="tech"><span>React</span><span>FastAPI</span><span>Geodados</span><span>Gemini</span></div></a>
