@@ -141,3 +141,9 @@
     padding-block: 10px;
   }
 }
+
+@media (min-width: 761px) {
+  .hero {
+    align-items: center;
+  }
+}
