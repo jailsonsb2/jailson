@@ -73,12 +73,35 @@
             <div><strong>~30%</strong><p>de ganho de produtividade observado na área em 12 meses durante a implantação, segundo medição da gerência.</p></div>
           </div>
         </article>
-        <div class="case-grid"><article class="case" id="ativacoes">
-      <div class="case-top"><span>Inteligência operacional</span><span class="case-origin">Claro Brasil</span></div>
-      <h3>Priorizar a ativação que destrava a entrega.</h3><p class="case-problem">Em um projeto para um dos maiores bancos do Brasil, a conclusão de cada agência dependia de todos os circuitos ativos.</p>
-      <div class="case-result"><strong>Menos retrabalho</strong><p>e prioridade orientada à conclusão das ativações, em vez da ordem de chegada.</p></div>
-      <details><summary>Minha contribuição e tecnologias <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Desenvolvi regras em DAX para priorizar o último circuito pendente e automatizei a sincronização de cadastros entre plataformas com Python.</p><p>O projeto envolvia cerca de 4 mil circuitos em aproximadamente 130 agências.</p><div class="tech"><span>DAX</span><span>Power BI</span><span>Python</span><span>Integração de legados</span></div></div></details>
-    </article><article class="case" id="pipelines">
+        <div class="case-grid">
+          <article class="case activation-case" id="ativacoes" aria-labelledby="ativacoes-title">
+            <div class="case-top"><span>Inteligência operacional</span><span class="case-origin">Claro Brasil</span></div>
+            <div class="activation-copy">
+              <h3 id="ativacoes-title">Redesenhei a fila de ativações para liberar o faturamento</h3>
+              <p>Num projeto para um dos maiores bancos do Brasil, um único circuito pendente impedia a Claro de faturar o serviço naquela agência.</p>
+              <p><strong>Criei a regra de priorização, desenvolvi o painel que orientava a fila e automatizei a sincronização de cadastros.</strong> Os operadores passaram a cadastrar cada ordem uma só vez.</p>
+            </div>
+            <dl class="activation-flow" aria-label="Mudança no critério de prioridade">
+              <div>
+                <dt>Antes</dt>
+                <dd>Atender por ordem de chegada</dd>
+              </div>
+              <div>
+                <dt>Depois</dt>
+                <dd>Priorizar o último circuito pendente</dd>
+                <dd>A última ativação concluía a entrega da agência.</dd>
+              </div>
+            </dl>
+            <p class="activation-scale">Escala do projeto <span>Cerca de <strong>4 mil circuitos</strong> em <strong>130 agências</strong></span></p>
+            <details>
+              <summary>Como implementei a solução <span aria-hidden="true">+</span></summary>
+              <div class="detail-body">
+                <p>Implementei a regra em DAX e integrei os painéis de Power BI aos dados de cadastro e monitoramento. Em Python, automatizei a leitura de novos cadastros da plataforma 3.0 e a replicação no sistema legado.</p>
+                <div class="tech"><span>DAX</span><span>Power BI</span><span>Python</span><span>Integração de legados</span></div>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="pipelines">
       <div class="case-top"><span>Engenharia de dados</span><span class="case-origin">Claro Brasil</span></div>
       <h3>Scripts isolados viraram pipelines.</h3><p class="case-problem">Rotinas independentes e tarefas agendadas dificultavam a manutenção e o acompanhamento das automações.</p>
       <div class="case-result"><strong>Rastreabilidade</strong><p>e padronização para manter e acompanhar os processos da área.</p></div>
@@ -115,7 +138,7 @@
             <ul>
               <li><a href="#agentinoc">Agentinoc</a></li>
               <li><a href="#dados">BI de produtividade</a></li>
-              <li><a href="#ativacoes">Priorização de ativações</a></li>
+              <li><a href="#ativacoes">Priorização de ativações para liberar faturamento</a></li>
               <li><a href="#pipelines">Pipelines operacionais com Airflow</a></li>
               <li><a href="#monitoramento">Atualização de cadastros de monitoramento</a></li>
               <li><a href="#portal">Portal operacional</a></li>
