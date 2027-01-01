@@ -82,3 +82,4 @@
 .work-list { padding-inline: 18px; }
 .project:nth-child(n) { border-top-color: var(--green); }
 .featured-results { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); }
+.case-grid + .featured { margin-top: 26px; }
